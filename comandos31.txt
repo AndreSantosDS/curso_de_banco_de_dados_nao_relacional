@@ -1,0 +1,5 @@
+Para atualizar um dado utilizamos o método updateOne;
+Primeiro realizamos o filtro e depois inserimos o que precisar ser atualizado;
+Exemplo: db.books.updateOne({_id: 314}, {$set: {pageCount: 1000}})
+Aqui atualizamos as páginas do livro com id 314 para 1000;
+O operador $set é onde ficam os valores a serem atualizados;

@@ -1,0 +1,3 @@
+Para exibir todas as collactions utilizamos: show collections
+Este comando de verificação nos ajuda a entender melhor o banco de dados;
+Lembrando que para uma cellection ser criada de fato, ela precisa ter algum dado inserido!

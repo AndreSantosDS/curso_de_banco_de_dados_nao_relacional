@@ -1,0 +1,6 @@
+Para criar um banco utilizamos a instrução: use <nome do banco>
+Isso fará cm que um banco seja inicializado, porém ele só será registrado de fato quando houver algum dado nele
+
+O comando USE também serve para mudar de banco
+
+Podemos checar o banco atual com o comando: db

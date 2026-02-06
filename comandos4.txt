@@ -1,0 +1,4 @@
+Para buscar dados utilizamos o comando: find
+Este comando recebe um filtro, para selecionarmos dados específicos;
+Exemplo: db.<collection>.find({nome: João})
+Exemplo: db.<collection>.find() -> retorna todos os dados

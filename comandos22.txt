@@ -1,0 +1,7 @@
+O método pretty não nos retorna todos os dados, e sim um cursor;
+Por isso precisamos digitar it para receber mais registros;
+È uma forma de retornar menos dados, uma espécie de paginação;
+O cursor também um objeto, que possui outros métodos em MongoDB;
+Geralmente modificando a forma que os dados são retornados;
+
+Exemplo: db.books.find().pretty()

@@ -1,0 +1,3 @@
+O operador $or é utilizado para resgatar dados que possuem um valor ou outro;
+Exemplo: db.books.find({$or: [{pageCount: {$gt:500}, _id: {$lt: 5}}]})
+Nesse caso buscamos por livros com mais de 500 páginas ou com id menor que 5;

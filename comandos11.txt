@@ -1,0 +1,6 @@
+Exportar bancos em JSON
+Outra ação comum é exportar bancos de dados;
+Para esta ação utilizamos: mongoexport -c <nome da collection> -d <database> -o <nome do arquivo>
+Onde definimos qual collection estamos exportando, qual banco e qual o arquivo de saída;
+
+Exemplo: mongoexport -c books -d booksData -o booksExample.json

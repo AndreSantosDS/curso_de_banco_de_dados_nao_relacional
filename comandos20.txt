@@ -1,0 +1,7 @@
+O Write Concern é uma configuração que pode ser inserida no insertMany;
+Podemos limitar o tempo de execução da inserção;
+Retornando um erro de time out caso execeda o mesmo;
+Exemplo: {w: "majority", wtimeout: 100}
+A inserção tem 100ms para ser executada;
+
+Exemplo: db.mercado.insertMany([{nome: "Tesoura", preco: 12.99}, {nome: "Peito de Frango", preco: 14.99}, {nome: "Ameixa", preco: 2.50}], {w: "majority", wtimeout: 1})

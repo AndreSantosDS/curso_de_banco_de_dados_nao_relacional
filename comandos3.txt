@@ -1,0 +1,3 @@
+Comando para criar uma collection: db.<collection>.insertOne(<dados>)
+collection é o nome da coleção (parecido com uma tabela no MySQL).
+ex: db.minhacollection.insertOne({c:1})

@@ -1,0 +1,6 @@
+Exportar muitas collections
+Quando o banco possui mais de uma collection a melhor opção de exportação é o mongodump;
+Utilizamos assim: mongodump -d <nome do banco> -o <diretorio>
+Onde o -o criará uma pasta, com os arquivos de cada collection;
+
+Exemplo: mongodump -d meuBanco -o meuBanco

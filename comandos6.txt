@@ -1,0 +1,24 @@
+Criação de collection implícita
+Há a possibilidade de criar a collection com um comando também;
+Exemplo: db.createCollection("nome", {opções})
+Podemos definir alguns parâmetros de configuração como: número máximo de registros, tamanho máximo da collection e etc;
+
+Exemplo: db.createCollection("minhacolecao", {capped: true, size: 1000, max: 3})
+
+🔒 capped: true
+Indica que a coleção é capped, ou seja:
+Tem tamanho máximo fixo
+Não cresce indefinidamente
+Quando atinge o limite, os documentos mais antigos são apagados automaticamente
+
+📦 size: 1000
+Define o tamanho máximo da coleção em bytes.
+Nesse caso: 1000 bytes (~1 KB)
+Quando esse tamanho é atingido, o MongoDB começa a remover os documentos mais antigos para liberar espaço.
+⚠️ Esse parâmetro é obrigatório em coleções capped.
+
+🔢 max: 3
+Define o número máximo de documentos na coleção.
+Aqui: no máximo 3 documentos
+Se tentar inserir o 4º:
+👉 o primeiro (mais antigo) é removido

@@ -1,0 +1,7 @@
+Importar bancos em JSON
+Um formato muito encontrado de bancos de MongoDB é .json;
+Vamos utilizar uma funcionalidade do tools para realizar a importação;
+O comando é: mongoimport <nome do arquivo> -d <nome do database> -c <nome da collection>
+Desta maneira criamos um banco de dados nomeado no comando e também uma collection;
+
+Exemplo: mongoimport books.json -d booksData -c books

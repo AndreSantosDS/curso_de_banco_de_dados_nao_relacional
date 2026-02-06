@@ -1,0 +1,3 @@
+Podemos remover os bancos também;
+O comando é: db.dropDatabase()
+Após a execução do comando, todos os dados e collectionsserão excluidos do sistema;

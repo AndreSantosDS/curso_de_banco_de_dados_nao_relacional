@@ -1,0 +1,6 @@
+Para inserir um document utilizamos o método insertOne
+Desta maneira: db.<collection>.insertOne({<>dados})
+Onde collection é o nome da collection que vamos inserir dados;
+E dados representa o conjunto de chaves e valores do dado em questão;
+
+Exemplo: db.create.insertOne({nome: "Matheus", idade: 30, esta_trabalhando: true, hobbies: ["Jogar","Programar"]})

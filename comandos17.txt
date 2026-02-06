@@ -1,0 +1,5 @@
+Podemos também inserir vários dados de uma vez só, com o método insertMany
+A sintaxe é a seguinte: db.<collection>.insertMany([<dados...>])
+Note que vamos precisar de um array, que vamos inserir os documentos, separados por vígula;
+
+Exemplo: db.provas.insertMany([{nome: "Paulo", notas: [10,7,6]},{nome: "Joana", notas: [9,8]}])

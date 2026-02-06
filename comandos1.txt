@@ -1,0 +1,20 @@
+show dbs -> serve para listar todos os bancos de dados existentes no servidor MongoDB ao qual você está conectado.
+
+use -> serve para selecionar (ou criar) um banco de dados com o qual você vai trabalhar no momento.
+
+db.teste.insertOne({a:5})
+Vamos por partes 👇
+🔹 db
+Representa o banco de dados atual que você está usando no MongoDB.
+
+🔹 teste
+É o nome da coleção (parecido com uma tabela no MySQL).
+Se a coleção não existir, o MongoDB cria automaticamente.
+
+🔹 insertOne()
+É o método usado para inserir um único documento na coleção.
+
+🔹 { a: 5 }
+É o documento que será salvo (em formato JSON/BSON).
+a → campo
+5 → valor

@@ -1,0 +1,3 @@
+Para remover todos os itens basta utilizar o deleteMany;
+Porém passando um filtro vazio;
+Exemplo: db.books.deleteMany({})

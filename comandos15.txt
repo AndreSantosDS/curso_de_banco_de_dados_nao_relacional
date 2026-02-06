@@ -1,0 +1,24 @@
+Forma simples de remover bancos
+Podemos criar um loop no nosso terminal que vai remover todos os bancos não necessários;
+Ou seja, precisamos preservar: admin, config e local;
+Os outros podem ser removidos da nossa base;
+Vamos criar o snippet!
+
+
+const protegidos = [
+  "admin",
+  "config",
+  "local",
+  "getapet",
+  "blog_simples",
+  "appointment_simples"
+];
+
+const bancos = db.adminCommand({ listDatabases: 1 }).databases;
+
+bancos.forEach(banco => {
+  if (!protegidos.includes(banco.name)) {
+    print("Removendo banco:", banco.name);
+    db.getMongo().getDB(banco.name).dropDatabase();
+  }
+});

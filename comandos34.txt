@@ -1,0 +1,4 @@
+Podemos trocar todos os dados do documento com o replaceOne;
+Ou seja, haverá uma substituição de dados;
+Exemplo: db.books.replaceOne({_id: 120},{foi: "substituido"})
+Neste caso trocamos todos os dados do registro id 120 para o document do segundo argumento;

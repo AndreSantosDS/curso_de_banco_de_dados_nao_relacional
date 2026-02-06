@@ -1,0 +1,3 @@
+Para remover mais de um item utilizamos deleteMany;
+Exemplo: db.books.deleteMany({categories: "Java"})
+Neste caso, removemos todos os livros da categoria Java;

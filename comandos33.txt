@@ -1,0 +1,4 @@
+O update pode servir para adicionar um dado ao document;
+Basta inserir um valor para uma chave que não existe no mesmo;
+Exemplo: db.books.updateMany({authors: "Vikram Goyal"}, {$set: {downloads: 1000}})
+Aqui adicionamos a chave downloads com o valor de 1000 a todos os livros de Vikram;

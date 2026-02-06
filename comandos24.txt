@@ -1,0 +1,6 @@
+Encontrar dado entre valores
+Para esta função vamos utilizar o operador $in;
+Teremos uma seção exclusiva para operadores posteriormente!
+Exemplo: db.books.find({categories: {$in: ["Java", "Internet"]}})
+Precisamos criar uma lista de valores que queremos buscar;
+Todos estes registros que contiverem um destes valores será retornado;

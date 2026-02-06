@@ -1,0 +1,5 @@
+Já sabemos que o _id é único e criado em todos os documentos da collection;
+Porém não necessariamente precisamos deixar a cargo do MongoDB, isso podemos criar o nosso próprio id;
+Exemplo: db.<collection>.insertOne({_id: "meuid", nome: "André"})
+
+Exemplo: b.mercado.insertOne({_id: "1002", nome: "Escova", preco: 5.99})

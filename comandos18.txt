@@ -1,0 +1,8 @@
+Existe um método chamado insert, que serve para inserir um ou mais dados;
+Exemplo: db.<collection>.insert()
+Porém ele é mais antigo, e os métodos mais atuais são insertOne e insertMany;
+Então é interessante utilizá-los em nossas aplicações, em vez de insert;
+
+Exemplos:
+db.mercado.insert({nome: "Banana", preco: 4.50})
+db.mercado.insert([{nome: "Banana", preco: 4.50}, {nome: "Sabão", preco: 14.20}, {nome: "Margarina", preco: 5.00}])
